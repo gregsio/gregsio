@@ -41,7 +41,7 @@ Systems and network engineering for the French counterpart to LinkedIn
 
 ###### LATEST CONTRIBUTION
 
-[theagentrouter/agent-router#2933](https://github.com/theagentrouter/agent-router/pull/2933): routing for tuned Gemini models on Vertex AI endpoints (Go, in review)
+[theagentrouter/agent-router#2933](https://github.com/theagentrouter/agent-router/pull/2933): routing for tuned Gemini models on Vertex AI endpoints (Go, merged)
 
 </td>
 </tr>
